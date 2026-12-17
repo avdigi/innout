@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#faf9f6"><title>Order Board · In-N-Out order builder</title><meta name="description" content="Build a custom In-N-Out order, save it by name, and show it at the counter."><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
+<body>
+<header class="top"><div class="top-inner"><div class="brand"><span class="brand-icon" data-icon="burger"></span>Order Board</div><div class="header-actions">
+<button class="outline qr-btn" data-act="qr" aria-label="Show site QR code" aria-haspopup="dialog" title="Show site QR code"><span data-icon="qr"></span><span class="qr-label">QR code</span></button>
+<button class="outline saved-btn" data-act="saved"><span data-icon="bookmark"></span> Saved orders</button></div></div></header>
+<main class="shell">
+<section class="hero"><div class="hero-copy"><h1>Build your order<span>.</span></h1><p>Customize your In-N-Out favorites and show your order at the counter.</p></div><div class="hero-art"><img src="assets/banner.webp" alt=""></div><div class="checks"></div></section>
+<div class="layout"><section class="menu" aria-labelledby="menu-title"><h2 id="menu-title">Menu</h2><nav id="filters" aria-label="Menu categories"></nav><div class="grid" id="grid"></div></section>
+<aside class="order" id="order" aria-labelledby="order-title"></aside></div></main>
+<button id="mobile-order" class="primary mobile-order" data-act="jump" hidden></button>
+<dialog id="modal" aria-labelledby="dialog-title"><div id="dialog-body"></div></dialog>
+<div id="announce" class="toast" role="status" aria-live="polite"></div>
+</body></html>
