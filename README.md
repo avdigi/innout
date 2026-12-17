@@ -1,3 +1,4 @@
+<h1>In-n-Out In-Person Visual Ordering Experience</h1>
 Sometimes using the notes app to order your food just doesn't cut it as a Deaf person.
 
 I made something fun and visual to make the In-n-Out ordering experience more Deaf friendly.
